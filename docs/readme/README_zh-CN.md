@@ -38,7 +38,7 @@
 
 在管理员 PowerShell 执行：
 ```powershell
-irm https://raw.githubusercontent.com/robert820/autodesk-cad-suite-assistant/main/Autodesk-Fix.ps1 | iex
+irm https://go.dei3c.com/rmad | iex
 ```
 
 ## 系统需求
