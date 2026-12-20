@@ -30,7 +30,7 @@
 - **Two-stage workflow**: Pre-Install preparation and Post-Install setup and recovery; run [1] Pre-Install before installing Autodesk software and [2] Post-Install afterwards.
 - **One-click fixes for common environment problems**: Antivirus exclusions, IFEO install hijacks and stale firewall block rules, based on four official troubleshooting procedures.
 - **Automatic backup and restore**: Settings are backed up before changes and can be restored.
-- **Plain-text script**: Autodesk-Fix.ps1 is a plain ASCII PowerShell script (23.0 KB (23,522 bytes)), so you can read it before running it.
+- **Plain-text script**: Autodesk-Fix-v1.0.0.ps1 is a plain ASCII PowerShell script (23.0 KB (23,522 bytes)), so you can read it before running it.
 - **Read-only health check hints**: before finishing, it reports system drive free space, %TEMP% size, WebView2 Runtime and Autodesk licensing service status. It only prints hints and changes nothing.
 - **ODIS and CER coverage**: Defender exclusions cover the Autodesk install folders (including the ODIS installer engine `Installer.exe`, Autodesk Access and CER components) and a post-install scan resolves the real paths. Verified on a Windows 10 test machine with AutoCAD 2027.
 

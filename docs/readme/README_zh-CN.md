@@ -30,7 +30,7 @@
 - **两阶段作业**：「安装前准备」与「安装后设置与复原」，建议安装 Autodesk 软件前先运行 [1] Pre-Install，装完再运行 [2] Post-Install。
 - **一键处理常见环境问题**：杀毒排除、IFEO 安装劫持与旧防火墙封锁规则，集成四篇官方常见环境排除流程。
 - **自动备份与还原**：处理前自动备份，并提供还原机制。
-- **纯明文脚本**：Autodesk-Fix.ps1 为纯 ASCII 明文 PowerShell 脚本（23.0 KB (23,522 bytes)），可先查看内容再运行。
+- **纯明文脚本**：Autodesk-Fix-v1.0.0.ps1 为纯 ASCII 明文 PowerShell 脚本（23.0 KB (23,522 bytes)），可先查看内容再运行。
 - **只读环境体检提示**：结束前检查系统盘剩余空间、临时文件夹大小、WebView2 Runtime 与 Autodesk 授权服务状态，只显示提示，不修改系统。
 - **覆盖 ODIS 与 CER 组件**：Defender 排除覆盖 Autodesk 安装目录（含 ODIS 安装引擎 `Installer.exe`、Autodesk Access 与 CER 组件），并在安装后动态扫描实际路径。已在 Windows 10 与 AutoCAD 2027 测试机实测通过。
 
