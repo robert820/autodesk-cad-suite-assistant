@@ -1,5 +1,5 @@
 # ==============================================================================
-# Autodesk Environment, Antivirus & Firewall Fix Script (v1.0.0)
+# Autodesk Environment, Antivirus & Firewall Fix Script (v1.0.1)
 # Supports: AutoCAD, Revit, Inventor Pro, Maya, 3ds Max (2020 - Latest)
 # Features:
 #   - Supports `irm <URL> | iex` with automatic UAC elevation
@@ -40,7 +40,7 @@ function Wait-AnyKey {
 
 Clear-Host
 Write-Host "==========================================================" -ForegroundColor Cyan
-Write-Host " Autodesk Environment & Antivirus Fix Tool (v1.0.0)       " -ForegroundColor Cyan
+Write-Host " Autodesk Environment & Antivirus Fix Tool (v1.0.1)       " -ForegroundColor Cyan
 Write-Host " (AutoCAD / Revit / Inventor Pro / Maya / 3ds Max)        " -ForegroundColor Cyan
 Write-Host "==========================================================" -ForegroundColor Cyan
 Write-Host ""
@@ -224,9 +224,8 @@ if (Test-Path $UsersRoot) {
 $DefenderExtensions = @(
     "3ds","ac$","apj","atc","bak","ctb","cui","cuix","dcl","dst","dwf","dwg",
     "dwl","dwl2","dwt","fbx","ipt","iam","idw","ipn","ipj","lin","ma","mat",
-    "max","mb","mns","mnu","pat","pgp","rfa","rft","rte","rvt","rws","dat",
-    "slog","shp","shx","stb","sv$","xml","mms","grs","sqlite","wdp","ldb",
-    "mdb","mui","aux","chm","xls","json","dyn"
+    "max","mb","mns","mnu","pat","pgp","rfa","rft","rte","rvt","rws","slog",
+    "shp","shx","stb","sv$","mms","grs","sqlite","wdp","ldb","aux","dyn"
 )
 
 # Covers both AdSSO (2020-2023) and Identity Manager (2024+)

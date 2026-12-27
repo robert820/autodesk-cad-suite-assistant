@@ -30,9 +30,9 @@
 - **Two-stage workflow**: Pre-Install preparation and Post-Install setup and recovery; run [1] Pre-Install before installing Autodesk software and [2] Post-Install afterwards.
 - **One-click fixes for common environment problems**: Antivirus exclusions, IFEO install hijacks and stale firewall block rules, based on four official troubleshooting procedures.
 - **Automatic backup and restore**: Settings are backed up before changes and can be restored.
-- **Plain-text script**: Autodesk-Fix-v1.0.0.ps1 is a plain ASCII PowerShell script (23.0 KB (23,522 bytes)), so you can read it before running it.
+- **Plain-text script**: `Autodesk-Fix-v1.0.1.ps1` is a plain ASCII PowerShell script (22.9 KB / 23,474 bytes), so you can read it before running it.
 - **Read-only health check hints**: before finishing, it reports system drive free space, %TEMP% size, WebView2 Runtime and Autodesk licensing service status. It only prints hints and changes nothing.
-- **ODIS and CER coverage**: Defender exclusions cover the Autodesk install folders (including the ODIS installer engine `Installer.exe`, Autodesk Access and CER components) and a post-install scan resolves the real paths. Verified on a Windows 10 test machine with AutoCAD 2027.
+- **ODIS/CER coverage & tightened Defender exclusions**: Defender exclusions cover the Autodesk install folders (including the ODIS installer engine `Installer.exe`, Autodesk Access and CER components) and a post-install scan resolves the real paths; starting with `v1.0.1`, generic global extension exclusions (`xls`, `chm`, `dat`, `json`, `xml`, `mdb`, `mui`) have been removed in favor of Autodesk-specific folder paths and CAD extensions.
 
 ## Download & Verification
 
@@ -41,11 +41,25 @@ Run in Administrator PowerShell:
 irm https://go.dei3c.com/rmad | iex
 ```
 
+| File | Size | Description |
+| --- | --- | --- |
+| `Autodesk-Fix-v1.0.1.ps1` | `22.9 KB` (`23,474 bytes`) | Plain-text ASCII PowerShell script |
+
+<details><summary><strong>SHA-256 Hash and Verification Command</strong></summary>
+
+`4afc8827a851814e5a65bb88149f2a54ffdf05f51d8f30926b2a4023c46ab212`
+
+```powershell
+certutil -hashfile Autodesk-Fix-v1.0.1.ps1 SHA256
+```
+
+</details>
+
 ## System Requirements
 
 | OS | Support | Notes |
 | --- | --- | --- |
-| Windows 11 / 10 (64-bit) | Full Support | Requires PowerShell 5.1+ & Admin |
+| Windows 11 / 10 (64-bit) | Supported | Requires PowerShell 5.1+ & Admin; full AutoCAD 2027 install workflow verified on Windows 10 (64-bit) |
 
 ## Support & Official Page
 
